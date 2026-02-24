@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EventEmitter Web App</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #343a40;
+      font-size: 2.5rem;
+    }
+
+    .btn {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      margin: 15px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    .error {
+      background-color: #dc3545;
+    }
+
+    .logout {
+      background-color: #17a2b8;
+    }
+
+    .feedback {
+      margin-top: 40px;
+      font-size: 1.2rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to Safia's Event App 🎉</h1>
+
+  <button class="btn" onclick="window.location.href='/login'">🔐 Login</button>
+  <button class="btn logout" onclick="window.location.href='/logout'">🚪 Logout</button>
+  <button class="btn error" onclick="window.location.href='/error'">⚠️ Trigger Error</button>
+
+  <div class="feedback">
+    <p>Check terminal logs for EventEmitter outputs 💻</p>
+  </div>
+
+</body>
+</html>
+
+   
